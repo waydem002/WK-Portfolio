@@ -4,6 +4,7 @@ A responsive, static portfolio showcasing my work in data science, analytics, ma
 
 **Portfolio owner:** Waheed Tunde Kehinde
 **GitHub:** [@waydem002](https://github.com/waydem002)
+**Live portfolio:** [waheed-kehinde-portfolio.vercel.app](https://waheed-kehinde-portfolio.vercel.app)
 
 ## Pages
 
@@ -45,11 +46,13 @@ python -m http.server 8000
 
 Then open [http://localhost:8000](http://localhost:8000). If Python is installed through the Windows launcher, `py -m http.server 8000` also works.
 
-## Deploy with GitHub Pages
+## Deploy with Vercel
 
-1. Open the repository's **Settings → Pages**.
-2. Select **Deploy from a branch** as the source.
-3. Choose the `main` branch and the `/(root)` folder, then save.
-4. Open the published URL shown in the Pages settings.
+This static site is deployed at [waheed-kehinde-portfolio.vercel.app](https://waheed-kehinde-portfolio.vercel.app). To deploy it from your Git repository:
+
+1. Import the repository in Vercel.
+2. Set the framework preset to **Other** and the project root to the repository root.
+3. Leave the build command and output directory blank; no build step is required.
+4. Deploy. Vercel will redeploy when you push changes to the connected branch.
 
 The site uses static HTML, CSS, and JavaScript. Google Fonts are loaded from Google Fonts; the page's font fallbacks remain available if the external service cannot be reached.
